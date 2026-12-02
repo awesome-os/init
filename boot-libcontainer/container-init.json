@@ -1,0 +1,12 @@
+{
+  "$schema": "https://awesome-os.github.io/schemas/boot-libcontainer-v1.json",
+  "target": "boot-libcontainer",
+  "style": "minimal-from-scratch-oci",
+  "baseImage": "ghcr.io/dockerimages/stealify:latest",
+  "init": "pid1/lo-init.mts",
+  "displayPolicy": "pid1/boot-display-policy.mts",
+  "remoteHil": {
+    "sshRequired": false,
+    "transport": "sectium-cloud-control-plane-mtls"
+  }
+}
